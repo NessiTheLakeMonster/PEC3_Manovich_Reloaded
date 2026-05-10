@@ -118,7 +118,7 @@ Estos repositorios se incluyen como referencia metodológica porque la actividad
 
 ## Bibliografía y referencias
 
-* Manovich, Lev. *El software toma el mando*. Barcelona: Editorial UOC, 2013. Especialmente capítulos 4 y 5, dedicados a la hibridación, la evolución del software y la remezcla profunda de medios.
+* Manovich, Lev. *El software toma el mando*. Especialmente capítulos 4 y 5, dedicados a la hibridación, la evolución del software y la remezcla profunda de medios.
 * Discord. *Developer Documentation*. [https://docs.discord.com/](https://docs.discord.com/)
 * Discord. *Activities Overview*. [https://docs.discord.com/developers/activities/overview](https://docs.discord.com/developers/activities/overview)
 * Discord. *Embedded App SDK*. [https://github.com/discord/embedded-app-sdk](https://github.com/discord/embedded-app-sdk)

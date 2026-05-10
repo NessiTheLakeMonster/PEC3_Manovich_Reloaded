@@ -19,6 +19,8 @@ Siguiendo la lectura de Manovich, especialmente los capítulos 4 y 5 indicados p
 
 ## Caso 1: Discord, Actividades y Bots
 
+<img src="https://preview.redd.it/i-was-bored-half-an-hour-later-a-copy-of-the-discord-logo-v0-1jc0vm7liky61.jpg?auto=webp&s=67cb612867ff2d88ab1effc532111632a60edfd9" style="center" />
+
 Mi relación personal con Discord empezó durante la pandemia, cuando lo conocí como una herramienta para quedar y jugar con mis amigos. Al principio lo entendía sobre todo como un espacio de ocio y comunicación, pero poco a poco se convirtió en una herramienta de uso cotidiano. Actualmente no lo asocio solo a mis amigos, sino también al trabajo con compañeros para realizar proyectos en grupo. Esta experiencia me permite observar cómo una misma plataforma puede integrar conversación, juego, organización y colaboración.
 
 Discord nació como una plataforma asociada a comunidades de videojuegos, pero actualmente funciona como un entorno híbrido de comunicación, ocio, gestión comunitaria y automatización. Su interés como caso de hibridación no está solo en que permita escribir mensajes, hablar por voz o compartir pantalla, sino en que reúne muchas prácticas dentro de una misma interfaz: chat, llamada, vídeo, streaming, canales temáticos, bots, roles, permisos y actividades compartidas.
@@ -40,6 +42,8 @@ También hay una forma de remezcla profunda, porque Discord no mezcla únicament
 ---
 
 ## Caso 2: Goodreads como base de datos social de lectura
+
+<img src="https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2025/07/p-1-91368403-goodreads-new-logo.jpg" />
 
 Conocí Goodreads a través de las redes sociales, en un contexto en el que muchas personas compartían lecturas, reseñas y retos personales. Desde entonces, me resulta útil para consultar opiniones sobre libros que quiero leer y para organizar una meta personal de lectura cada año. Esta experiencia me interesa porque muestra cómo una práctica individual, como leer, puede transformarse mediante el software en una actividad social, medible y compartida.
 
@@ -70,6 +74,16 @@ Los dos casos seleccionados permiten aplicar la idea de Manovich de que el softw
 En Discord, la hibridación une mensajería, voz, vídeo, juego, automatización y gestión comunitaria. En Goodreads, la hibridación une catálogo bibliográfico, red social, archivo personal, recomendación algorítmica y visualización de datos. En ambos casos, el software actúa como capa organizadora: define qué puede hacer el usuario, qué datos se producen, cómo circulan y cómo se relacionan con otros usuarios.
 
 Estos ejemplos muestran que la cultura digital contemporánea no se basa únicamente en consumir contenidos, sino en interactuar con sistemas que registran, ordenan, recomiendan y amplían nuestras acciones culturales.
+
+---
+
+## Conclusiones
+
+El análisis de Discord y Goodreads permite comprobar que la hibridación digital no consiste simplemente en juntar varios medios dentro de una misma aplicación. En ambos casos, el software transforma prácticas culturales previas y las reorganiza en experiencias nuevas. Discord convierte la conversación en un entorno programable donde se cruzan comunicación, juego, colaboración, gestión comunitaria y automatización. Goodreads transforma la lectura en una práctica social, medible y conectada mediante bases de datos, reseñas, listas y recomendaciones.
+
+Desde la perspectiva de Manovich, los dos ejemplos muestran cómo el software funciona como una capa cultural que modifica lo que hacemos con los medios. No solo usamos Discord para hablar ni Goodreads para buscar libros: ambas plataformas producen nuevas formas de relación, participación y representación. En Discord, la comunidad se construye mediante canales, bots y actividades. En Goodreads, la identidad lectora se construye mediante estanterías, valoraciones y metas personales.
+
+Por ello, estos casos podrían formar parte de una actualización de El software toma el mando, ya que reflejan cómo la cultura digital actual depende de plataformas híbridas donde los límites entre medio, interfaz, base de datos y red social son cada vez más difusos.
 
 ---
 

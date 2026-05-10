@@ -3,7 +3,7 @@
 **Autora:** Inés María Barrera Llerena <br>
 **Asignatura:** Cultura Digital <br>
 **Actividad:** PEC 3 <br>
-**Repositorio:** `PEC3_Manovich_Reloaded`
+**Repositorio:** [PEC3_Manovich_Reloaded](https://github.com/NessiTheLakeMonster/PEC3_Manovich_Reloaded)
 
 ---
 
@@ -15,17 +15,27 @@ El análisis parte de la idea de que el software no actúa únicamente como una 
 
 Siguiendo la lectura de Manovich, especialmente los capítulos 4 y 5 indicados para esta PEC, se prestará atención a conceptos como **hibridación**, **evolución del software**, **remezcla profunda**, **interfaz**, **software cultural** y **metamedio**. En ambos casos, lo importante no es solo que varias funciones aparezcan juntas, sino que se integran en una experiencia coherente: Discord ya no es solo un chat, y Goodreads ya no es solo una base de datos de libros.
 
+En este sentido, Manovich plantea que el software no solo permite crear o acceder a medios, sino que actúa como una capa que reorganiza las prácticas culturales. Por eso, el análisis de Discord y Goodreads no se centra únicamente en sus contenidos, sino en las operaciones que hacen posibles: clasificar, buscar, recomendar, automatizar, compartir e interactuar.
+
 ---
 
 ## Caso 1: Discord, Actividades y Bots
 
-<img src="https://preview.redd.it/i-was-bored-half-an-hour-later-a-copy-of-the-discord-logo-v0-1jc0vm7liky61.jpg?auto=webp&s=67cb612867ff2d88ab1effc532111632a60edfd9" style="center" />
+<p align="center">
+  <img src="https://preview.redd.it/i-was-bored-half-an-hour-later-a-copy-of-the-discord-logo-v0-1jc0vm7liky61.jpg?auto=webp&s=67cb612867ff2d88ab1effc532111632a60edfd9" width="500" />
+</p>
+
+<p align="center">
+  <em>Imagen 1. Discord como espacio híbrido de comunicación, juego, comunidad y automatización.</em>
+</p>
 
 Mi relación personal con Discord empezó durante la pandemia, cuando lo conocí como una herramienta para quedar y jugar con mis amigos. Al principio lo entendía sobre todo como un espacio de ocio y comunicación, pero poco a poco se convirtió en una herramienta de uso cotidiano. Actualmente no lo asocio solo a mis amigos, sino también al trabajo con compañeros para realizar proyectos en grupo. Esta experiencia me permite observar cómo una misma plataforma puede integrar conversación, juego, organización y colaboración.
 
 Discord nació como una plataforma asociada a comunidades de videojuegos, pero actualmente funciona como un entorno híbrido de comunicación, ocio, gestión comunitaria y automatización. Su interés como caso de hibridación no está solo en que permita escribir mensajes, hablar por voz o compartir pantalla, sino en que reúne muchas prácticas dentro de una misma interfaz: chat, llamada, vídeo, streaming, canales temáticos, bots, roles, permisos y actividades compartidas.
 
 Desde las gafas de Manovich, Discord puede entenderse como un ejemplo de software cultural. Una conversación que antes habría ocurrido en un foro, una llamada, una partida multijugador o una reunión de grupo puede desarrollarse ahora dentro de un mismo servidor. El usuario no cambia constantemente de aplicación, sino que habita un espacio modular formado por canales, archivos, enlaces, audio, vídeo e integraciones externas.
+
+Esta idea conecta con el concepto de metamedio desarrollado por Manovich: el ordenador y las plataformas de software no contienen un único medio, sino que integran y hacen convivir múltiples técnicas de representación, interacción y comunicación. Discord funciona de esta manera porque convierte un servidor en un espacio donde se mezclan canales de texto, voz, vídeo, bots, permisos y actividades ejecutables.
 
 La hibridación es especialmente visible en las Actividades. Estas permiten ejecutar experiencias compartidas dentro de Discord, como juegos o propuestas colaborativas. Aquí la interfaz de comunicación se convierte también en plataforma de ejecución. El chat, la voz y la presencia social no acompañan simplemente a la actividad, sino que forman parte de su funcionamiento. Conversar, jugar, mirar, coordinarse y colaborar dejan de ser acciones separadas.
 
@@ -43,7 +53,13 @@ También hay una forma de remezcla profunda, porque Discord no mezcla únicament
 
 ## Caso 2: Goodreads como base de datos social de lectura
 
-<img src="https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2025/07/p-1-91368403-goodreads-new-logo.jpg" />
+<p align="center">
+  <img src="https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2025/07/p-1-91368403-goodreads-new-logo.jpg" width="500" />
+</p>
+
+<p align="center">
+  <em>Imagen 2. Goodreads como plataforma híbrida entre catálogo bibliográfico, red social y archivo personal de lectura.</em>
+</p>
 
 Conocí Goodreads a través de las redes sociales, en un contexto en el que muchas personas compartían lecturas, reseñas y retos personales. Desde entonces, me resulta útil para consultar opiniones sobre libros que quiero leer y para organizar una meta personal de lectura cada año. Esta experiencia me interesa porque muestra cómo una práctica individual, como leer, puede transformarse mediante el software en una actividad social, medible y compartida.
 
@@ -52,6 +68,8 @@ Goodreads es una plataforma centrada en libros, reseñas y recomendaciones, pero
 Antes de plataformas como Goodreads, la relación con los libros se organizaba en espacios más separados. Las bibliotecas y catálogos servían para localizar obras; los diarios de lectura registraban experiencias personales; las reseñas aparecían en prensa, blogs o revistas; y las conversaciones sobre libros se producían en clubes, aulas o foros. Goodreads reconfigura todas estas prácticas dentro de una misma interfaz.
 
 Desde la perspectiva de Manovich, Goodreads muestra cómo el software transforma un objeto cultural tradicional, el libro, en un nodo dentro de una red de datos. Cada obra aparece acompañada de metadatos: título, autoría, edición, portada, puntuación, reseñas, géneros, listas y etiquetas. Sin embargo, esos datos no son solo informativos. El usuario los activa al clasificar, puntuar, reseñar, comparar, archivar y compartir sus lecturas.
+
+Este funcionamiento se relaciona con la idea de que los medios digitales adquieren propiedades nuevas gracias al software, como la buscabilidad, la clasificación, la visualización y la recomendación. En Goodreads, el libro deja de ser solo una obra cultural aislada y pasa a formar parte de una red de datos conectada con otros libros, usuarios, reseñas y hábitos de lectura.
 
 La hibridación principal se produce entre la base de datos bibliográfica y la red social. Las estanterías virtuales, como leído, leyendo o quiero leer, convierten la lectura en una práctica visible y cuantificable. Una experiencia íntima se traduce en datos que pueden circular: número de libros leídos, progreso, estrellas, comentarios, retos anuales y recomendaciones. Así, el perfil de usuario funciona como una autobiografía lectora construida mediante software.
 
@@ -69,7 +87,7 @@ Goodreads puede entenderse como un caso de remezcla profunda porque une el catá
 
 ## Relación con Manovich
 
-Los dos casos seleccionados permiten aplicar la idea de Manovich de que el software modifica los medios al convertirlos en estructuras ampliables, combinables y programables. Discord y Goodreads no son solamente aplicaciones con varias funciones, sino entornos donde técnicas y prácticas de medios diferentes se integran en nuevas experiencias.
+Los dos casos seleccionados permiten aplicar la idea de Manovich de que el software modifica los medios al convertirlos en estructuras ampliables, combinables y programables. En los capítulos dedicados a la hibridación y la evolución del software, Manovich explica que los medios digitales no se limitan a reunir contenidos distintos, sino que combinan técnicas, interfaces y formas de interacción que antes pertenecían a medios separados. Discord y Goodreads no son solamente aplicaciones con varias funciones, sino entornos donde prácticas de medios diferentes se integran en nuevas experiencias.
 
 En Discord, la hibridación une mensajería, voz, vídeo, juego, automatización y gestión comunitaria. En Goodreads, la hibridación une catálogo bibliográfico, red social, archivo personal, recomendación algorítmica y visualización de datos. En ambos casos, el software actúa como capa organizadora: define qué puede hacer el usuario, qué datos se producen, cómo circulan y cómo se relacionan con otros usuarios.
 
@@ -83,7 +101,7 @@ El análisis de Discord y Goodreads permite comprobar que la hibridación digita
 
 Desde la perspectiva de Manovich, los dos ejemplos muestran cómo el software funciona como una capa cultural que modifica lo que hacemos con los medios. No solo usamos Discord para hablar ni Goodreads para buscar libros: ambas plataformas producen nuevas formas de relación, participación y representación. En Discord, la comunidad se construye mediante canales, bots y actividades. En Goodreads, la identidad lectora se construye mediante estanterías, valoraciones y metas personales.
 
-Por ello, estos casos podrían formar parte de una actualización de El software toma el mando, ya que reflejan cómo la cultura digital actual depende de plataformas híbridas donde los límites entre medio, interfaz, base de datos y red social son cada vez más difusos.
+Por ello, estos casos podrían formar parte de una actualización de *El software toma el mando*, ya que reflejan cómo la cultura digital actual depende de plataformas híbridas donde los límites entre medio, interfaz, base de datos y red social son cada vez más difusos.
 
 ---
 
@@ -93,11 +111,14 @@ Para la elaboración de esta PEC se tendrán en cuenta los siguientes repositori
 
 * Lord of the Files: [https://github.com/WiredEnterprise/Lord-of-the-Files](https://github.com/WiredEnterprise/Lord-of-the-Files)
 * Metodología Crowdsourcing: [https://github.com/mgea/CCpapers/tree/main/MetodologiaCrowdsourcing](https://github.com/mgea/CCpapers/tree/main/MetodologiaCrowdsourcing)
+
+Estos repositorios se incluyen como referencia metodológica porque la actividad propone trabajar desde una lógica de cultura compartida, escritura abierta y publicación en GitHub, siguiendo una filosofía cercana al crowdsourcing y a las prácticas colaborativas del desarrollo de software.
+
 ---
 
 ## Bibliografía y referencias
 
-* Manovich, Lev. *El software toma el mando*. Barcelona: Editorial UOC, 2013.
+* Manovich, Lev. *El software toma el mando*. Barcelona: Editorial UOC, 2013. Especialmente capítulos 4 y 5, dedicados a la hibridación, la evolución del software y la remezcla profunda de medios.
 * Discord. *Developer Documentation*. [https://docs.discord.com/](https://docs.discord.com/)
 * Discord. *Activities Overview*. [https://docs.discord.com/developers/activities/overview](https://docs.discord.com/developers/activities/overview)
 * Discord. *Embedded App SDK*. [https://github.com/discord/embedded-app-sdk](https://github.com/discord/embedded-app-sdk)
